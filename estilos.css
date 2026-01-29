@@ -1,0 +1,93 @@
+.barra-superior {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #333;
+    color: #ffffff;
+    padding: 10px 20px;
+    height: 50px;
+    position: relative;
+}
+
+/* Logo: tamaño controlado en la barra */
+.barra-superior .logo {
+    height: 36px;
+    width: auto;
+}
+
+.barra-superior .perfil {
+    height: 36px;
+    width: auto;
+}
+
+/* Icono hamburguesa (tres barras) */
+.hamburger {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    width: 40px;
+    height: 40px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 8px;
+}
+
+.hamburger span {
+    display: block;
+    width: 100%;
+    height: 3px;
+    background-color: #fff;
+    border-radius: 2px;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.2);
+}
+
+.hamburger:hover span {
+    background-color: #ddd;
+}
+
+/* Menú que se abre al hacer clic */
+.menu-nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background-color: #333;
+    flex-direction: column;
+    padding: 10px 0;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+
+.menu-nav.abierto {
+    display: flex;
+}
+.video{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.video img{
+    width: 50%;
+    height: 10%;
+    object-fit: cover;
+}
+.menu-nav a {
+    color: #000000;
+    text-decoration: none;
+    padding: 12px 20px;
+}
+
+.menu-nav a:hover {
+    background-color: #ffffff;
+}
+
+.contenido caja1{
+    border-radius: 50%;
+    height: 5%;
+    width: 5%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

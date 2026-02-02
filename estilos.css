@@ -83,11 +83,11 @@
     background-color: #ffffff;
 }
 
-.contenido caja1{
+.caja1{
     border-radius: 50%;
     height: 5%;
     width: 5%;
-    display: flex;
-    justify-content: center;
-    align-items: center;
+    display: flex; 
+    background-color: #000000;
+    position: absolute;
 }
